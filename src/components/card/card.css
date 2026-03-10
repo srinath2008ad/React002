@@ -1,0 +1,19 @@
+.card{
+    height: auto;
+    width: auto;
+    background-color: white;
+    border: 1px solid orange;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.card p{
+    font-size: small;
+}
+.image-title{
+    display: flex;
+    gap: 10px;
+}
+.image-title img{
+    border-radius: 10px;
+}
